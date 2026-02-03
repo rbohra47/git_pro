@@ -1,0 +1,7 @@
+git init
+git add
+git status
+git commit -m " "
+git restore file_name
+git --staged file_name (staged->working_dir back)
+
